@@ -155,4 +155,4 @@ Requer Node.js 26 ou mais novo. Testes de ponta a ponta (com Docker, num ambient
 
 ## Licença
 
-[AGPL-3.0](LICENSE). Você pode usar, estudar, modificar e redistribuir o Jatobá. Se oferecer uma versão modificada para outras pessoas usarem pela rede, precisa disponibilizar o código-fonte dessa versão.
+[MIT](LICENSE). Até o commit `74d4d63`, o código era AGPL-3.0, e quem o recebeu nessa época continua com essa licença para aquelas versões. A troca permite levar o código para o [My Board](https://github.com/rya112/my-board), que é MIT, onde o Jatobá passa a viver como o subprojeto de finanças.

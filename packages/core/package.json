@@ -20,5 +20,5 @@
     "postgres": "^3.4.9",
     "zod": "^4.6.7"
   },
-  "license": "AGPL-3.0-only"
+  "license": "MIT"
 }
