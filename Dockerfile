@@ -3,7 +3,7 @@
 # ---- Build ----
 # Roda na arquitetura de quem constrói (rápido, sem emulação): o resultado é JavaScript
 # e as dependências de produção não têm partes nativas, então servem para amd64 e arm64.
-FROM --platform=$BUILDPLATFORM node:26-alpine AS build
+FROM --platform=$BUILDPLATFORM node:26-alpine3.24 AS build
 WORKDIR /app
 COPY package.json package-lock.json ./
 COPY packages/core/package.json packages/core/
@@ -14,7 +14,8 @@ COPY packages ./packages
 RUN npm run build && npm prune --omit=dev
 
 # ---- Execução ----
-FROM node:26-alpine
+# Alpine fixado: o 3.25 (o node:26-alpine de agora) não tem mais o postgresql16-client.
+FROM node:26-alpine3.24
 ARG JATOBA_VERSION=dev
 ENV NODE_ENV=production \
     JATOBA_VERSION=${JATOBA_VERSION}
