@@ -13,7 +13,7 @@ Cada versão tem as seções **Novidades**, **Correções**, **Segurança** e, q
 - Validação da configuração na partida: usuário e senha obrigatórios no `.env`, senha com 14 caracteres ou mais e diferente da senha de exemplo.
 - Página provisória e verificação de saúde em `/health`.
 - Extratos OFX fictícios para testes.
-- Licença AGPL-3.0.
+- Licença MIT. Até o commit `74d4d63` era AGPL-3.0; quem recebeu o código nessa época continua com a AGPL para aquelas versões. Nenhuma versão foi publicada em Releases nem como imagem.
 - Login com o usuário e a senha do `.env`. A sessão expira depois de 60 minutos sem uso ou 12 horas depois do login, o que vier primeiro (`JATOBA_SESSION_IDLE_MINUTES` e `JATOBA_SESSION_MAX_HOURS`), e o botão **Sair** a encerra. Trocar o usuário ou a senha encerra as sessões abertas.
 - No celular, o menu vira uma gaveta lateral aberta pelo ícone ☰ (só CSS, sem script).
 - Migrações do banco na partida, numa única transação: se uma falhar, nada muda e a aplicação não sobe.
